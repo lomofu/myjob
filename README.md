@@ -1,24 +1,11 @@
-# myjob
+**English** · [简体中文](README.zh-CN.md)
 
-## Project setup
-```
-npm install
-```
+# MyJob
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+This Vue single-page application keeps its application code in [src](src/) and static files in [public](public/).
 
-### Compiles and minifies for production
-```
-npm run build
-```
+## Development
 
-### Lints and fixes files
-```
-npm run lint
-```
+Install dependencies with `npm ci`, then run `npm run serve` for hot reload. Use `npm run build` for production output and `npm run lint` to check and fix files.
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+See [Vue configuration](vue.config.js) and the [Vue CLI reference](https://cli.vuejs.org/config/).
